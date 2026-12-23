@@ -17,6 +17,7 @@ if "Unexpected error" in raw or "Best streak" not in raw:
 
 # The numbers count contributions (commits, pull requests, issues, reviews).
 raw = raw.replace("Commits streaks", "Contribution streak").replace("Commits per day", "Contributions per day")
+raw = re.sub(r"(Average per day at ~\d+)\.\d+", r"\1", raw)
 
 # Fade the weeks in once, oldest first.
 weeks = iter(range(100))
