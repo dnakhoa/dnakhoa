@@ -13,6 +13,8 @@ vehicle-to-grid (V2G) electric-vehicle networks.
 
 Previously: Master of IT, La Trobe University, Melbourne.
 
+Homepage, with my free books, courses and papers: [dnakhoa.github.io](https://dnakhoa.github.io/)
+
 <br clear="right">
 
 ### Selected work
