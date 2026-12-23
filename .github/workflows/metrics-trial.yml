@@ -1,0 +1,45 @@
+name: Metrics trial
+on:
+  push:
+    branches: [claude/metrics-trial]
+permissions:
+  contents: write
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - {name: base, base: "header, activity, community, repositories"}
+          - {name: calendar, base: "", iso: "yes"}
+          - {name: languages, base: "", lang: "yes"}
+          - {name: habits, base: "", habits: "yes"}
+          - {name: achievements, base: "", ach: "yes"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          token: ${{ github.token }}
+          user: dnakhoa
+          filename: ${{ matrix.name }}.svg
+          output_action: none
+          config_timezone: Pacific/Auckland
+          base: ${{ matrix.base }}
+          plugin_isocalendar: ${{ matrix.iso || 'no' }}
+          plugin_isocalendar_duration: full-year
+          plugin_languages: ${{ matrix.lang || 'no' }}
+          plugin_languages_details: percentage
+          plugin_habits: ${{ matrix.habits || 'no' }}
+          plugin_habits_charts: yes
+          plugin_achievements: ${{ matrix.ach || 'no' }}
+          plugin_achievements_display: compact
+      - name: Keep the result
+        run: |
+          mkdir -p trial && cp /metrics_renders/* trial/ && ls -la trial
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add trial && git commit -m "trial: ${{ matrix.name }} [skip ci]"
+          git pull --rebase origin claude/metrics-trial && git push
