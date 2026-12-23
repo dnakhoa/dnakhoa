@@ -17,14 +17,14 @@ Previously: Master of IT, La Trobe University, Melbourne.
 
 ### Selected work
 
-| Project | What it is | Built with |
-|---|---|---|
-| **[obol-ledger](https://github.com/dnakhoa/obol-ledger)** | Double-entry accounting ledger whose rules are enforced by the database. [Live demo](https://obol-ledger.vercel.app) | TypeScript, Postgres, Next.js |
-| **[agent-to-production](https://github.com/dnakhoa/agent-to-production)** | Course that takes one support agent to production, graded on what it did | Python |
-| **[everything-data-structures](https://github.com/dnakhoa/everything-data-structures)** | Free book: 37 chapters, 304 exercises with worked solutions. [Read](https://dnakhoa.github.io/everything-data-structures/) | Python, C, C++, Java, Go |
-| **[frontier-llm-engineering](https://github.com/dnakhoa/frontier-llm-engineering)** | Free field guide to how large language models are built, with 19 runnable labs. [Read](https://dnakhoa.github.io/frontier-llm-engineering/) | Python, PyTorch |
-| **[system-design-playground](https://github.com/dnakhoa/system-design-playground)** | System design in 26 modules, from fundamentals to LLM platforms. [Read](https://dnakhoa.github.io/system-design-playground/) | Written course |
-| **[commonboard](https://github.com/dnakhoa/commonboard)** | The task board I plan my own days on | TypeScript |
+| Project | What it is |
+|---|---|
+| **[obol-ledger](https://github.com/dnakhoa/obol-ledger)** | Double-entry accounting ledger whose rules are enforced by the database. TypeScript, Postgres, Next.js. [Live demo](https://obol-ledger.vercel.app) |
+| **[agent-to-production](https://github.com/dnakhoa/agent-to-production)** | Course that takes one support agent to production, graded on what it did. Python. |
+| **[everything-data-structures](https://github.com/dnakhoa/everything-data-structures)** | Free book: 37 chapters, 304 exercises with worked solutions. Python, C, C++, Java, Go. [Read](https://dnakhoa.github.io/everything-data-structures/) |
+| **[frontier-llm-engineering](https://github.com/dnakhoa/frontier-llm-engineering)** | Free field guide to how large language models are built, with 19 runnable labs. Python, PyTorch. [Read](https://dnakhoa.github.io/frontier-llm-engineering/) |
+| **[system-design-playground](https://github.com/dnakhoa/system-design-playground)** | System design in 26 modules, from fundamentals to LLM platforms. [Read](https://dnakhoa.github.io/system-design-playground/) |
+| **[commonboard](https://github.com/dnakhoa/commonboard)** | The task board I plan my own days on. TypeScript. |
 
 <details>
 <summary><b>How obol-ledger keeps its invariants</b></summary>
